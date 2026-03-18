@@ -1,0 +1,9 @@
+1 open zip file extract all 
+2 open file in vs code 
+3 open terminal to check python is installed   command type  python --version 
+ 4 cd project <-command ( to run project  it should be in Project/project folder)
+ 5 run command type ->pip install flask 
+ 6 run command type ->pip install -r requirements.txt ( if  not install  use  this command ->pip install Flask==2.3.3 Werkzeug==2.3.7 Jinja2==3.1.2)
+7  run command type->python app.py
+8 it will display some msg like Smart Study Planner running at http://127.0.0.1:5000  
+9 copy that http://........ part and paste in browser to open it 
